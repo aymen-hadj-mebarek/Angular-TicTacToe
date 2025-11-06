@@ -1,0 +1,81 @@
+/* === BOARD CONTAINER === */
+.board {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 3rem auto;
+  padding: 20px;
+  background: linear-gradient(135deg, #1e1e2f, #2d2d44);
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  width: fit-content;
+  transition: transform 0.3s ease;
+}
+
+.board:hover {
+  transform: scale(1.02);
+}
+
+/* === EACH ROW === */
+.row {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+
+/* === OPTIONAL ACTIVE STATE === */
+app-cell.active {
+  background: linear-gradient(145deg, #ff9a3c, #ff4e50);
+  box-shadow: 0 0 15px rgba(255, 120, 80, 0.8);
+}
+
+/* === MESSAGE BOX === */
+.msg {
+  /* margin-left: 25%; */
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(90deg, #ff6a00, #ee0979);
+  padding: 12px 25px;
+  border-radius: 10px;
+  display: inline-block;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 15px rgba(255, 90, 90, 0.4);
+  animation: glow 1.5s ease-in-out infinite alternate;
+}
+
+.button{
+  cursor: pointer;
+  border: none;
+  transition: transform 0.3s ease;
+}
+
+.button:hover{
+  background: linear-gradient(90deg, #ee0979, #ff6a00);
+  box-shadow: 0 4px 15px rgba(255, 90, 90, 0.6);
+  transform: scale(1.02);
+  /* width: 101%; */
+}
+
+/* glowing message effect */
+@keyframes glow {
+  from {
+    box-shadow: 0 0 10px rgba(255, 100, 80, 0.4);
+  }
+  to {
+    box-shadow: 0 0 25px rgba(255, 150, 120, 0.8);
+  }
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 600px) {
+  app-cell {
+    width: 70px;
+    height: 70px;
+  }
+}

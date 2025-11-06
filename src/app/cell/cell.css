@@ -1,0 +1,35 @@
+/* .cell{
+  width: 80px;
+  height: 80px;
+  border: 2px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+} */
+
+
+/* === CELLS === */
+.cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 90px;
+  height: 90px;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #3e3e60, #2a2a40);
+  box-shadow: inset 0 0 5px rgba(255, 255, 255, 0.05),
+              0 4px 10px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.25s ease;
+  color: white;
+}
+
+.cell:hover {
+  background: linear-gradient(145deg, #4a4a72, #353552);
+  transform: scale(1.08);
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.2);
+}

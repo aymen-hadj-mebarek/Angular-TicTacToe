@@ -1,0 +1,18 @@
+<div class="board">
+@for (row of board; track $index; let x = $index) {
+  <div class="row">
+  @for(cell of row; track $index; let y = $index) {
+    <app-cell [finishedIn]="finished" [valueInput]="cell" [X]="x" [Y]="y" [player]="player_1 ? 'X' : 'O'" (PosOutput)="getPos($event)" (msgOutput)="showMsg($event)" ></app-cell>
+  }
+  </div>
+}
+</div>
+<div style="display: flex; justify-content: center; margin-top: 20px;">
+<div class="msg"> {{msg}} </div>
+</div>
+
+@if(finished) {
+  <div style="display: flex; justify-content: center; margin-top: 20px;">
+    <button class="msg button" (click)="resetBoard()">Restart Game</button>
+  </div>
+}

@@ -1,0 +1,5 @@
+@if (typeof(valueInput()) == 'number' && !finishedIn()) {
+  <div class="cell" (click)="cellClicked()" >{{ valueInput() }}</div>
+}@else {
+  <div class="cell" >{{ valueInput() }}</div>
+}
