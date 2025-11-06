@@ -1,59 +1,42 @@
-# TicTacToe
+# Tic Tac Toe (Angular 20)
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.6.
+A simple **Tic Tac Toe** game built with **Angular 20 (standalone components)**.  
+This project was made as part of my Angular learning journey.
 
-## Development server
+## 🧩 Overview
+The game is composed of two main components:
+- **Board Component** – handles the grid, turn logic, win/draw detection, and reset.
+- **Cell Component** – represents each cell and communicates user clicks to the board.
 
-To start a local development server, run:
+## 🚀 Features
+- Standalone Angular components using `@Component({standalone: true})`.
+- One-way data flow with `input()` and `output()` signals.
+- Dynamic board rendering with Angular 20's new `@for` and `@if` syntax.
+- Win and draw detection logic.
+- Simple restart system.
 
+## 🧠 What’s Good
+✅ Modern Angular syntax (signals, inputs/outputs, standalone components).  
+✅ Clean component separation (`Board` ↔ `Cell`).  
+✅ Functional game logic with reset and win checking.  
+✅ Clear use of state management (`player_1`, `turn`, `finished`).
+
+## ⚠️ What Could Be Improved
+- Use explicit typing instead of `any[]` (e.g. `(string | number)[][]`).  
+- Prevent clicking already-played or finished cells.  
+- Refactor draw check (trigger only if no win).  
+- Move inline styles to `.css`.  
+- Disable clicks after the game ends.
+
+## 🖥️ How to Run
 ```bash
+# clone repo
+git clone https://github.com/aymen-hadj-mebarek/Angular-TicTacToe
+cd Angular-TicTacToe
+
+# install dependencies
+npm install
+
+# run the app
 ng serve
 ```
-
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
